@@ -14,6 +14,7 @@ I work on [pytamil](https://github.com/srix/pytamil), a python library and I ext
 * Tilix
 * Terminator
 * hyper
+* mlterm
 
 # Hacks to get Terminal with variable width font support
 ### KDE Konsole Terminal , version 17.12.3 only on Kubuntu/Ubuntu 18.04 Virtualbox
