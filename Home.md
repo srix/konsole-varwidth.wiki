@@ -12,6 +12,7 @@ I work on [pytamil](https://github.com/srix/pytamil), a python library and I ext
 * GTK terminal
 * LXterminal 
 * Tilix
+* Terminator
 * hyper
 
 # Hacks to get Terminal with variable width font support
