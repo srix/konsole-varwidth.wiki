@@ -20,7 +20,9 @@ I work on [pytamil](https://github.com/srix/pytamil), a python library and I ext
 Tested . works. ofcourse you need to SSH from the Konsole app on the VM to your host machine (can be local or remote)
 
 ### KDE Konsole Terminal , version 17.12.3 only as snap application. Ergo! this project [konsole-varwidth](https://github.com/srix/konsole-varwidth)
-Tested on Kubuntu 20.04 . Works. Rendering is clear. But I faced challenges with IME input . Ubuntu uses IBus for typing non latin languages like Indic (Tamil, Hindi etc), Chinese, Korean. I am hoping IBus should work on Konsole Snap [[1]](https://forum.snapcraft.io/t/ibus-input-method-not-available-in-qt5-applications/11712) . Not able to test it. I use Kubuntu + Fcitx for typing Tamil (could not get [KDE and Ibus work on 20.04](https://forum.mxlinux.org/viewtopic.php?t=54506) ). Snap support of Fcitx is not good or doesnot exist
+Tested on Kubuntu 20.04 . Works. Rendering is clear. You need to SSH from the Konsole app on the VM to your host machine (can be local or remote). This is because snap apps are watered down virtual machines and may not have all the packages on the host machines.
+
+But I faced challenges with IME input . Ubuntu uses IBus for typing non latin languages like Indic (Tamil, Hindi etc), Chinese, Korean. I am hoping IBus should work on Konsole Snap [[1]](https://forum.snapcraft.io/t/ibus-input-method-not-available-in-qt5-applications/11712) . Not able to test it. I use Kubuntu + Fcitx for typing Tamil (could not get [KDE and Ibus work on 20.04](https://forum.mxlinux.org/viewtopic.php?t=54506) ). Snap support of Fcitx is not good or doesnot exist
 
 ### using Jupyter notebook
 jupyter notebook renders var-width font correctly. you can execute shell commands using [! operator](https://stackoverflow.com/questions/38694081/executing-terminal-commands-in-jupyter-notebook).
